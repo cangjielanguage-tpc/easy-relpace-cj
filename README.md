@@ -5,8 +5,8 @@
 
 
 <p align="center">
-<img alt="" src="https://img.shields.io/badge/release-v0.0.1-brightgreen" style="display: inline-block;" />
-<img alt="" src="https://img.shields.io/badge/cjc-v0.53.4-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/release-v1.0.0-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/cjc-v1.2.0-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/cjcov-0.0%25-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/state-孵化/毕业-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/domain-HOS/Cloud-brightgreen" style="display: inline-block;" />
@@ -24,29 +24,26 @@
 ### 源码目录
 
 ```shell
-|-- doc
-|   |-- assets
-|   |-- design.md
-|   `-- feature_api.md
-|-- src
-|   |-- Er.cj
-|   |-- Er_test.cj
-|   `-- main.cj
-|-- test
-|   |-- HLT
-|   `-- LLT
-|-- CHANGELOG.md
-|-- LICENSE
-|-- README.OpenSource
-|-- README.md
-|-- cjpm.lock
-`-- cjpm.toml
-
+.
+├── doc
+│   ├── assets
+│   ├── design.md
+│   └── feature_api.md
+├── src
+│   └── Er.cj
+├── test
+│   └── LLT
+│       └── Er_test.cj
+├── CHANGELOG.md
+├── LICENSE
+├── README.OpenSource
+├── README.md
+└── cjpm.toml
 ```
 
 - `doc` 文档目录，用于存API接口文档
 - `src` 是库源码目录
-- `test` 存放 HLT 测试用例、LLT 自测用例、FUZZ 测试用例和文档示例用例
+- `test` 存放 LLT 自测用例
 
 ### 接口说明
 
@@ -111,7 +108,7 @@ func testl_er_1(): Unit {
 在下述版本验证通过：
 
 ```
-Cangjie Version: 0.57.3
+Cangjie Version: 1.2.0
 ```
 
 ## 开源协议

@@ -1,9 +1,6 @@
-/*
- * Copyright (c) Huawei Technologies Co., Ltd. 2024-2024. All rights reserved.
- */
 package easyreplace
 
-import std.collection.ArrayList
+import std.collection.*
 import std.unicode.*
 
 public open class Er {
@@ -37,7 +34,7 @@ public open class Er {
                         }
                     }
                     if (found) {
-                        foundIndexArray.append(i)
+                        foundIndexArray.add(i)
                     }
                 }
             } else {
@@ -50,7 +47,7 @@ public open class Er {
                         }
                     }
                     if (found) {
-                        foundIndexArray.append(i)
+                        foundIndexArray.add(i)
                     }
                 }
             }
@@ -67,7 +64,7 @@ public open class Er {
     private static func stringise(incoming: String): ArrayList<String> {
         // 如果传入的对象不是数组，直接转换为字符串并返回
         let result = ArrayList<String>()
-        result.append(incoming)
+        result.add(incoming)
         return result
     }
     /**
@@ -313,13 +310,12 @@ public open class Er {
                     continue
                 }
             }
-            replacementRecipe.append([foundBeginningIndex, foundEndingIndex])
+            replacementRecipe.add([foundBeginningIndex, foundEndingIndex])
         }
         if (!replacementRecipe.isEmpty()) {
             for (i in 0..Int64(replacementRecipe.size) - 1) {
                 if (replacementRecipe[i][1] > replacementRecipe[i + 1][0]) {
-                    // replacementRecipe.get(i + 1) = replacementRecipe.get(i);
-                    replacementRecipe.set(i + 1, replacementRecipe.get(i).getOrThrow())
+                    replacementRecipe[i + 1] = replacementRecipe[i]
                 }
             }
             replacementRecipe.removeIf({elem: Array<Int64> => elem[0] == elem[1]})
